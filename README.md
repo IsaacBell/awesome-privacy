@@ -154,6 +154,7 @@
 ## Transparency and Leak-Test Tools
 
 - [BrowserLeaks](https://browserleaks.com/) - Test suite that reveals what your browser leaks about you.
+- [BOGON Browser Comparison](https://bogon.com/other-browser?utm_source=isaacbell_awesome_privacy&utm_medium=listing&utm_campaign=directory) - Compare two browsers on the same device and connection to see which browser and network readings change.
 - [Privacy Tests](https://privacytests.org/) - Independent browser privacy test results and comparisons.
 - [whoer.net](https://whoer.net/) - Check your IP, proxy, VPN, and anonymity status.
 - [DNS Leak Test](https://dnsleaktest.com/) - Detect whether your DNS queries leak outside your VPN tunnel.
